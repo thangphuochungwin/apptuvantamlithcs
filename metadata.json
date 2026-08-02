@@ -1,0 +1,6 @@
+{
+  "name": "Tư Vấn Tâm Lý THCS",
+  "description": "Hệ thống tư vấn tâm lý học đường an toàn, bảo mật dành cho học sinh THCS và Ban tư vấn học đường.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
